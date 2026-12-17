@@ -75,6 +75,26 @@ const Home = ({
         </div>
       </section>
 
+      {/* Featured projects */}
+      {featured_posts.enable && featuredPosts.length > 0 && (
+        <section className="section">
+          <div className="container">
+            {markdownify(featured_posts.title, "h2", "section-title mb-10")}
+            <div className="row">
+              {featuredPosts.map((post) => (
+                <div className="mb-12 md:col-6 lg:col-4" key={post.slug}>
+                  <Post post={post} />
+                </div>
+              ))}
+            </div>
+            <div className="text-center">
+              <Link className="btn btn-primary" href={`/${blog_folder}`}>
+                View All Projects
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
     </Base>
   );
 };

@@ -59,12 +59,16 @@ const Post = ({ post }) => {
           {dateFormat(post.frontmatter.date)}
         </li>
       </ul>
-      <p>{post.content.slice(0, Number(summary_length))}</p>
+      <p>
+        {post.frontmatter.description
+          ? post.frontmatter.description
+          : post.content.slice(0, Number(summary_length))}
+      </p>
       <Link
         className="btn btn-outline-primary mt-4"
         href={`/${blog_folder}/${post.slug}`}
       >
-        Read More
+        View Project
       </Link>
     </div>
   );

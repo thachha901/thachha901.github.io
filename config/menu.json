@@ -9,7 +9,11 @@
       "url": "/about"
     },
     {
-      "name": "Preview",
+      "name": "Projects",
+      "url": "/posts"
+    },
+    {
+      "name": "Publications",
       "url": "/preview"
     },
     {
@@ -27,12 +31,12 @@
       "url": "/about"
     },
     {
-      "name": "Contact",
-      "url": "/contact"
+      "name": "Projects",
+      "url": "/posts"
     },
     {
-      "name": "Privacy Policy",
-      "url": "#"
+      "name": "Contact",
+      "url": "/contact"
     }
   ]
 }

@@ -1,7 +1,6 @@
 ---
-title: About The Author
-image: /images/author.png
-description: "Pham Ngoc Thach Ha - Computer Vision & Optimization Engineer Portfolio"
+title: About Me
+description: "Pham Ngoc Thach Ha - AI / Computer Vision Engineer"
 layout: about
 education:
   title: Education
@@ -9,34 +8,41 @@ education:
     - university: "VNU University of Engineering and Technology"
       content: "BSc. Computer Science • 2022 – 2026 • GPA: 8.07/10"
 experience:
-  title: Awards & Certifications
+  title: Skills & Highlights
   list:
-    - "Excellent Graduation Thesis (10/10)"
-    - "VNU-UET Research Competition - Honourable Mention"
-    - "IELTS 7.0"
-    - "Languages: Python, Java, C++, Julia"
-    - "Tools: PyTorch, OpenCV, NumPy, Scikit-learn"
-    - "Specialisation: Computer Vision, AI & Deep Learning"
+    - "Computer Vision: object detection & tracking, OCR, face recognition, video understanding"
+    - "Deployment: NVIDIA DeepStream, real-time & edge inference optimization"
+    - "Languages: Python, C++, Julia"
+    - "Tools: PyTorch, OpenCV, Ultralytics, PaddleOCR, NumPy, Scikit-learn"
+    - "CVPR 2026 Workshop first author; Best Thesis Award (10/10, rank 1/123)"
+    - "English: IELTS 7.5"
 
 ---
 
-I am a Computer Vision researcher with experience in both academic research and industrial AI development, specializing in deep learning for video understanding, including micro-expression recognition, remote physiological measurement, and representation learning. Through research publications and real-world AI projects, I have developed expertise in designing, implementing, and evaluating machine learning models, and I aspire to pursue graduate studies to advance robust, interpretable, and human-centered computer vision systems.
+I am an AI / Computer Vision Engineer who builds vision systems from research to production. My work covers object detection and tracking, OCR, face recognition and video understanding, with a focus on real-time inference on NVIDIA edge devices. I have shipped production pipelines for enterprise clients and published as first author at a CVPR 2026 Workshop. I am open to remote roles and contracts in any timezone.
 
 ***
 
 ## Work Experience
 
+### **AI Vision Engineer** @ ATIN Advanced Technology Innovation JSC
+*Sep 2026 – Present*
+
+* **Production Computer Vision Pipelines** | *PyTorch, NVIDIA DeepStream, OpenCV*
+  * Own end-to-end computer vision pipelines across data curation, PyTorch model training, camera control and production deployment for real-time OCR, object detection and tracking, and attendance tracking.
+  * Engineer high-throughput RTSP video analytics workflows with NVIDIA DeepStream, optimizing inference latency and runtime efficiency on edge devices under varying lighting and motion blur.
+
 ### **Computer Vision & Optimization Engineer** @ [AimeSoft](https://www.aimesoft.com/)
-*May 2026 – Present*
+*May 2026 – Sep 2026*
 
 * **Industrial AI & CAD Automation Systems** | *Python, Julia, OpenCV, AutoCAD, DIALux*
-  * Develop algorithmic pipelines for semantic information extraction, layer understanding, and CAD automation, enabling autonomous room detection with 80–90% accuracy.
-  * Design lighting automation placement optimization algorithms and heuristic methods for layout planning, optimizing CPU/GPU utilization and reducing runtime by 30–50% under real-world constraints.
-  * Implement automated wiring placement algorithms using geometric routing techniques to optimize wire length and reduce component clipping under spatial constraints.
-  * Integrate modular software components and backend APIs to connect AI models with user-facing production systems.
+  * Developed algorithmic pipelines for semantic information extraction, layer understanding, and CAD automation, enabling autonomous room detection with 80–90% accuracy.
+  * Designed lighting automation placement optimization algorithms and heuristic methods for layout planning, optimizing CPU/GPU utilization and reducing runtime by 30–50% under real-world constraints.
+  * Implemented automated wiring placement algorithms using geometric routing techniques to optimize wire length and reduce component clipping under spatial constraints.
+  * Integrated modular software components and backend APIs to connect AI models with user-facing production systems.
 * **Facial Recognition & Biometric Systems** | *Linux, PyTorch, TensorRT, FastAPI, InsightFace, RetinaFace*
-  * Optimize face detection and recognition workflows, improving inference speed by 30% and boosting detection sensitivity while maintaining high accuracy in production.
-  * Build end-to-end machine learning pipelines for industrial AI applications, focusing on robust data preprocessing and model evaluation.
+  * Optimized face detection and recognition workflows, improving inference speed by 30% and boosting detection sensitivity while maintaining high accuracy in production.
+  * Built end-to-end machine learning pipelines for industrial AI applications, focusing on robust data preprocessing and model evaluation.
 
 ### **Research Programmer** @ [CECCS](http://www.ceccs.edu.vn/) (Center for Environmental Economics and Climate Change Studies)
 *Oct 2025 – Apr 2026*

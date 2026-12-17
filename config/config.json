@@ -1,6 +1,6 @@
 {
   "site": {
-    "title": "Pham Ha's portfolio",
+    "title": "Pham Ha | AI / Computer Vision Engineer",
     "base_url": "/",
     "favicon": "/images/favicon.png",
     "logo": "/images/logo.png",
@@ -22,31 +22,30 @@
   },
   "params": {
     "tag_manager_id": "",
-    "footer_content": "Computer Vision & Optimization Engineer portfolio. Specializing in deep learning for video understanding and industrial AI automation.",
+    "footer_content": "AI / Computer Vision Engineer building detection, tracking, OCR, face recognition and video understanding systems, from research to edge deployment.",
     "copyright": "Designed by [Statichunt](https://statichunt.com/) | Customized by Pham Ha"
   },
-
   "metadata": {
     "meta_author": "Pham Ha",
     "meta_image": "/images/og-image.png",
-    "meta_description": "Pham Ha's Portfolio"
+    "meta_description": "Portfolio of Pham Ngoc Thach Ha, AI / Computer Vision Engineer: computer vision projects, CVPR 2026 Workshop publication and work experience."
   },
   "widgets": {
     "about": {
       "enable": true,
-      "content": "Lorem ipsum dolor sit amet, conse tfctetur adipiscing elit. Vel in in donec iaculis tempasus odio nunc laoreet . Libero ullam rgscorper."
+      "content": "AI / Computer Vision Engineer in Hanoi. I build detection, tracking, OCR and face recognition systems and deploy them on NVIDIA edge devices. First author of a CVPR 2026 Workshop paper."
     },
     "featured_posts": {
       "enable": true,
-      "title": "Blog Categories",
+      "title": "Featured Projects",
       "showPost": 3
     },
     "categories": {
       "enable": true,
-      "title": "Blog Categories"
+      "title": "Project Tags"
     },
     "newsletter": {
-      "enable": true,
+      "enable": false,
       "title": "Newsletter",
       "content": "Join thousands of Tiny Salt subscribers and get our best recipes delivered each week!",
       "privacy_policy_page": "#",
@@ -54,7 +53,7 @@
     }
   },
   "disqus": {
-    "enable": true,
+    "enable": false,
     "shortname": "themefisher-template",
     "settings": {}
   }

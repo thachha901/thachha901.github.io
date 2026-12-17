@@ -1,5 +1,5 @@
 ---
-title: "Preview & Publications"
+title: "Publications & Achievements"
 description: "Pham Ngoc Thach Ha - Publications, Projects & Achievements"
 layout: "preview"
 draft: false
@@ -45,8 +45,8 @@ achievements:
         content: "Recognized for graduation thesis with perfect score (10/10)."
   - title: "Certifications"
     items:
-      - title: "IELTS 7.0"
-        institution: "British Council"
-        period: "Apr 2022"
+      - title: "IELTS 7.5"
+        institution: "IELTS Academic"
+        period: ""
         content: "English language proficiency certification."
 ---

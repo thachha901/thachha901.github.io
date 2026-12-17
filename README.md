@@ -1,33 +1,26 @@
-<h1 align=center>Geeky Nextjs</h1>
+# Pham Ha | AI / Computer Vision Engineer – Portfolio
 
+Personal portfolio of **Pham Ngoc Thach Ha**: computer vision projects, publications and work experience.
 
-#### Preview
+- **Projects:** PTZ camera control & multi-frame OCR, edge face analytics & check-in, engineering drawing OCR, DiffME (CVPR 2026 Workshop), Reperio-rPPG (JVCI)
+- **Contact:** thachha901@gmail.com · [GitHub](https://github.com/thachha901)
 
- - [Demo](https://themewagon.github.io/geeky-nextjs/)
+## Run locally
 
-#### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/geeky-nextjs/)
- 
- 
-## Getting Started
-
-Clone from GitHub 
-```
-https://github.com/themewagon/geeky-nextjs.git
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
 ```
 
-## Author
+## Where to edit content
 
-Design and code are completely written by Statichunt's design and development team.  
+| What | File |
+|---|---|
+| Home banner | `content/_index.md` |
+| About & experience | `content/about.md` |
+| Publications & achievements | `content/preview.md` |
+| Projects (one file each) | `content/posts/*.md` |
+| Menu, site title, footer | `config/menu.json`, `config/config.json` |
 
-
-## License
-
- - Design and Code is Copyright &copy; [Statichunt](https://statichunt.com/)
- - Licensed under [MIT]
- - Distributed by [ThemeWagon](https://themewagon.com)
-
-
-
-
-
+Built with Next.js and Tailwind CSS, based on the Geeky Next.js theme by Statichunt (MIT).
