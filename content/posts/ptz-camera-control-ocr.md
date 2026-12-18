@@ -26,6 +26,6 @@ An automated, closed-loop **PTZ (Pan-Tilt-Zoom)** camera system that patrols mon
 - Running recognition only on usable frames, which removes most false readings.
 - Recent updates cut end-to-end latency, both in PTZ response and OCR inference time.
 
-**Stack:** Python, OpenCV, object detection, OCR, PTZ camera control, web dashboard.
+**Stack:** Python, C++, PyTorch, OpenCV, ONVIF / Pelco-D (PTZ Control), RTSP, NVIDIA DeepStream, TensorRT, ONNX, PaddleOCR, Docker, Web Dashboard.
 
 The full source is not public. A walkthrough or live demo is available on request at [thachha901@gmail.com](mailto:thachha901@gmail.com).

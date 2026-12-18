@@ -25,6 +25,6 @@ A GPU-accelerated edge video analytics and automated check-in system for real-ti
 - **Live view decoupled from AI processing:** playback stays smooth, and bounding boxes are drawn only on captured event snapshots.
 - **Service split:** `face-stream` (ingestion, tracking, filtering, web UI), `face-engine` (embedding and vector matching) and `face-attributes` (auxiliary models) can be scaled independently.
 
-**Stack:** NVIDIA DeepStream, GPU decoding, multi-object tracking, face detection and recognition, vector matching, web UI.
+**Stack:** NVIDIA DeepStream, GStreamer, TensorRT, ONNX, NVIDIA Jetson, RTSP, GPU Hardware Decoding (NVDEC), Multi-Object Tracking, Face Recognition, Vector Matching, Docker, Web UI.
 
 The full source is not public. A walkthrough or live demo is available on request at [thachha901@gmail.com](mailto:thachha901@gmail.com).

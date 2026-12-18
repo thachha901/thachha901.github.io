@@ -10,12 +10,12 @@ education:
 experience:
   title: Skills & Highlights
   list:
-    - "Computer Vision: object detection & tracking, OCR, face recognition, video understanding"
-    - "Deployment: NVIDIA DeepStream, real-time & edge inference optimization"
+    - "Computer Vision & Camera Systems: object detection & multi-object tracking, OCR, face recognition, PTZ camera control (ONVIF/Pelco-D), RTSP video analytics"
+    - "Edge AI & Deployment: NVIDIA DeepStream, TensorRT, ONNX, GStreamer, NVIDIA Jetson, Docker, Linux, ROS2"
     - "Languages: Python, C++, Julia"
-    - "Tools: PyTorch, OpenCV, Ultralytics, PaddleOCR, NumPy, Scikit-learn"
+    - "Frameworks & Tools: PyTorch, OpenCV, Ultralytics (YOLO, RT-DETR), PaddleOCR, NumPy, Scikit-learn"
     - "CVPR 2026 Workshop first author; Best Thesis Award (10/10, rank 1/123)"
-    - "English: IELTS 7.5"
+    - "English: IELTS 7.5 • Available for Global Remote Roles & Contracts"
 
 ---
 
@@ -28,9 +28,10 @@ I am an AI / Computer Vision Engineer who builds vision systems from research to
 ### **AI Vision Engineer** @ ATIN Advanced Technology Innovation JSC
 *Sep 2026 – Present*
 
-* **Production Computer Vision Pipelines** | *PyTorch, NVIDIA DeepStream, OpenCV*
-  * Own end-to-end computer vision pipelines across data curation, PyTorch model training, camera control and production deployment for real-time OCR, object detection and tracking, and attendance tracking.
-  * Engineer high-throughput RTSP video analytics workflows with NVIDIA DeepStream, optimizing inference latency and runtime efficiency on edge devices under varying lighting and motion blur.
+* **Production Computer Vision Pipelines** | *PyTorch, NVIDIA DeepStream, GStreamer, TensorRT, ONNX, ONVIF/Pelco-D, Docker, Jetson*
+  * Own end-to-end computer vision pipelines across data curation, PyTorch model training, PTZ camera control (ONVIF/Pelco-D), and Dockerized production deployment for real-time OCR, object detection and tracking, and attendance analytics.
+  * Engineer high-throughput RTSP video analytics workflows with NVIDIA DeepStream, GStreamer, TensorRT, and ONNX, optimizing inference latency and runtime efficiency on NVIDIA Jetson edge devices under varying lighting and motion blur.
+  * Implemented image-quality gating and multi-frame result aggregation so recognition executes only on usable frames, reducing false readings in production camera streams.
 
 ### **Computer Vision & Optimization Engineer** @ [AimeSoft](https://www.aimesoft.com/)
 *May 2026 – Sep 2026*
