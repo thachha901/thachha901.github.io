@@ -45,7 +45,7 @@ I am an AI / Computer Vision Engineer who builds vision systems from research to
   * Optimized face detection and recognition workflows, improving inference speed by 30% and boosting detection sensitivity while maintaining high accuracy in production.
   * Built end-to-end machine learning pipelines for industrial AI applications, focusing on robust data preprocessing and model evaluation.
 
-### **Research Programmer** @ [CECCS](http://www.ceccs.edu.vn/) (Center for Environmental Economics and Climate Change Studies)
+### **Research Programmer** @ [CECCS](https://www.ceccs.org/) (Center for Environmental Economics and Climate Change Studies)
 *Oct 2025 – Apr 2026*
 
 * **VN_RE: Energy Systems Modeling & Placement Optimization** | *Julia, Python, JuMP, GIS, Financial Modeling*
